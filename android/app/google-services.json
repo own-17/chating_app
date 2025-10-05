@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "50384482374",
+    "project_id": "chatapp-4139c",
+    "storage_bucket": "chatapp-4139c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50384482374:android:3c0b14f210bc7c33501a47",
+        "android_client_info": {
+          "package_name": "com.example.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNo0s9jXSiXDZUIaEp5_XaL02ftq_xlW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50384482374:android:7d7d5456e2adf9f4501a47",
+        "android_client_info": {
+          "package_name": "com.example.ecomer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNo0s9jXSiXDZUIaEp5_XaL02ftq_xlW0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
